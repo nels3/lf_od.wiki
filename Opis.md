@@ -2,10 +2,10 @@ Wiki dla projektu korzystającego z biblioteki OpenCV na odroidzie C1.
 
 Wyniki działania programu na zdjęciach:
 
-[[https://github.com/nels3/lf_od/blob/master/1.jpg|alt=octocat]]
+[[https://github.com/nels3/lf_od/blob/master/24_03/1.jpg|alt=octocat]]
 
 A tutaj wyniki z próbnego działania na odroidzie:
-[[https://github.com/nels3/lf_od/blob/master/6.png]]
+[[https://github.com/nels3/lf_od/blob/master/24_03/6.png]]
 
 Zdjęcia wykonane na torze z kamerką Kurokesu (26.03):
 
